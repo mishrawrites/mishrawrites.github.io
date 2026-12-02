@@ -143,6 +143,8 @@ p{font-size:clamp(calc(14px * var(--km,1)),calc(var(--u)*1.28),21px);line-height
 .vis{margin-top:auto;color:var(--lime);flex:none;display:flex;align-items:flex-end;min-height:0}
 .light .front:not(.hero) .vis{color:var(--limed)}
 .vis svg{height:clamp(calc(30px * var(--km,1)),calc(var(--u)*4.4),74px);width:auto;max-width:100%}
+.vis.logo{justify-content:center;width:100%;flex:1 1 auto;min-height:0;align-items:flex-end}
+.vis.logo img{max-height:clamp(calc(60px * var(--km,1)),calc(var(--u)*9),170px);max-width:100%;width:auto;height:auto;object-fit:contain}
 .vis.big2 svg{height:clamp(calc(34px * var(--km,1)),calc(var(--u)*5.2),86px)}
 .vis.ic svg{height:clamp(calc(28px * var(--km,1)),calc(var(--u)*3.6),58px)}
 .vis.route{width:100%}.vis.route svg{width:100%;height:clamp(calc(22px * var(--km,1)),calc(var(--u)*3),44px)}
@@ -384,6 +386,7 @@ body.on-lime #segs button.on::before{background:var(--ink)}
  .node{padding:8px 14px;gap:10px;border-radius:14px}.node b{font-size:22px}.node.loud{padding:12px 16px}.node.loud b{font-size:30px}.node-ic{height:26px}.link{height:16px!important}
  #c11 .choices{gap:8px}#c11 .choice{padding:9px 14px;font-size:13px}
 }
+@media (max-width:700px){.vis.logo img{max-height:min(190px,24dvh)}}
 @media (max-width:700px) and (max-height:740px){.ch .vis{display:none}.ch .hd .eq{font-size:13.5px}.face{padding:11px 13px}.funnel li{font-size:10px}.funnel{gap:0}.brow{position:relative;grid-template-columns:minmax(0,1fr) auto auto;padding:7px 8px 9px}.brow .track{position:absolute;left:8px;right:8px;bottom:2px;grid-column:auto;grid-row:auto}.bar{height:3px}#c1 .batbox{width:min(46vw,220px)}}
 #c1:not(.scrolly){overflow:hidden}
 /* last resort on tiny screens: no overlap, the chapter scrolls instead */
@@ -447,8 +450,8 @@ body.on-lime #segs button.on::before{background:var(--ink)}
 <div class="bd">
 <p class="hint in" style="--i:3"><i></i>Tap a brand to flip it<span class="swipe"> · swipe for more →</span></p>
 <div class="cards c4 rail">
-<div class="flip in" style="--i:3"><div class="face front"><span class="pl">+</span><h3>Red Bull</h3><p class="soft">Wings. Spectacle.</p><div class="vis big2"><svg viewBox="0 0 120 50" fill="currentColor" aria-hidden="true"><path d="M58 32C46 12 24 6 4 9c8 4 13 8 15 12-8 0-13 2-17 6 12 0 22 2 30 6-6 2-10 5-12 9 15 0 29-3 38-10z"/><path d="M62 32C74 12 96 6 116 9c-8 4-13 8-15 12 8 0 13 2 17 6-12 0-22 2-30 6 6 2 10 5 12 9-15 0-29-3-38-10z"/></svg></div></div><div class="face back"><span class="pl">+</span><svg class="wm" viewBox="0 0 120 64" aria-hidden="true"><use href="#wm"/></svg><p class="kick">What it owns</p><p class="fig">Spectacle</p><p class="line">Stunts and events. Also the Tata Mumbai Marathon’s partner, so we stay off its route.</p></div></div>
-<div class="flip in" style="--i:4"><div class="face front"><span class="pl">+</span><h3>Monster</h3><p class="soft">Claws. Gaming.</p><div class="vis big2"><svg viewBox="0 0 120 50" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" aria-hidden="true"><path d="M30 4c10 12 12 26 6 42"/><path d="M56 2c10 13 12 28 6 46"/><path d="M82 4c10 12 12 26 6 42"/></svg></div></div><div class="face back"><span class="pl">+</span><svg class="wm" viewBox="0 0 120 64" aria-hidden="true"><use href="#wm"/></svg><p class="kick">What it owns</p><p class="fig">Gaming</p><p class="line">Loud music and late nights. Not the 24–28 fitness crowd.</p></div></div>
+<div class="flip in" style="--i:3"><div class="face front"><span class="pl">+</span><h3>Red Bull</h3><p class="soft">Wings. Spectacle.</p><div class="vis logo"><img src="assets/rivals/redbull-wings.png" alt="A Red Bull can with wings"></div></div><div class="face back"><span class="pl">+</span><svg class="wm" viewBox="0 0 120 64" aria-hidden="true"><use href="#wm"/></svg><p class="kick">What it owns</p><p class="fig">Spectacle</p><p class="line">Stunts and events. Also the Tata Mumbai Marathon’s partner, so we stay off its route.</p></div></div>
+<div class="flip in" style="--i:4"><div class="face front"><span class="pl">+</span><h3>Monster</h3><p class="soft">Claws. Gaming.</p><div class="vis logo"><img src="assets/rivals/monster-claw.png" alt="The Monster claw mark"></div></div><div class="face back"><span class="pl">+</span><svg class="wm" viewBox="0 0 120 64" aria-hidden="true"><use href="#wm"/></svg><p class="kick">What it owns</p><p class="fig">Gaming</p><p class="line">Loud music and late nights. Not the 24–28 fitness crowd.</p></div></div>
 <div class="flip in" style="--i:5"><div class="face front"><span class="pl">+</span><h3>Zyro, HELL Zero</h3><p class="soft">Zero sugar, cheaper.</p><div class="vis price"><p class="kick">Price per can</p><div class="pr"><span>GiGi</span><i style="--w:100%"></i><b>₹125</b></div><div class="pr"><span>Zyro</span><i style="--w:61%"></i><b>₹76</b></div><div class="pr"><span>HELL Zero</span><i style="--w:52%"></i><b>₹65</b></div></div></div><div class="face back"><span class="pl">+</span><svg class="wm" viewBox="0 0 120 64" aria-hidden="true"><use href="#wm"/></svg><p class="kick">Price per 100 ml</p><p class="fig">40–50% less</p><p class="line">Zero sugar for less. So zero sugar alone can’t sell GiGi.</p></div></div>
 <div class="flip in" style="--i:6"><div class="face front hero glow"><span class="pl">+</span><h3>GiGi</h3><p>Everyday energy. Tired? Go again.</p><div class="vis"><div class="mb" style="color:var(--lime)" data-mini><div class="mbs"><i></i><i></i><i></i><i></i></div><div class="mbn"></div></div></div></div><div class="face back"><span class="pl">+</span><svg class="wm" viewBox="0 0 120 64" aria-hidden="true"><use href="#wm"/></svg><p class="kick">Where GiGi wins</p><p class="fig">Ordinary days</p><p class="line">No rival shows a normal person on a normal tired day. That space is ours.</p></div></div>
 </div>
@@ -867,6 +870,7 @@ function fit(c){c.classList.remove('scrolly');let k=1;c.style.setProperty('--k',
 function fitAll(){chs.forEach(fit)}
 let fitT;addEventListener('resize',()=>{clearTimeout(fitT);fitT=setTimeout(fitAll,120)});
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitAll);
+addEventListener('load',fitAll);document.querySelectorAll('.vis img').forEach(i=>{if(!i.complete)i.addEventListener('load',()=>fit(i.closest('.ch')))});
 fitAll();
 /* ---------- start gate ---------- */
 const startEl=document.getElementById('start'),goBtn=document.getElementById('go');
